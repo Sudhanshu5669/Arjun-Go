@@ -5,8 +5,8 @@ import "github.com/gin-gonic/gin"
 func main() {
 	r := gin.Default()
 
-	r.GET("/", func(c *gin.Context) {
-		c.JSON(200, gin.H{"message": "Hello from gin!"})
+	r.GET("/health", func(c *gin.Context) {
+		c.JSON(200, gin.H{"message": "Hello from gin, everything is healthy!"})
 	})
 
 	r.Run("localhost:8080")
